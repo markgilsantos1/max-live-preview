@@ -13,7 +13,7 @@ It is deliberately a one-way, manual export loop: geometry is transferred throug
 
 ## Feasibility at a glance
 
-- **Corona Interactive Rendering (IR):** useful for progressive look development within Max. It still evaluates Corona's path-traced scene and shares machine resources; render time and convergence depend on scene complexity, CPU/GPU availability, memory, and settings. It is not a guaranteed real-time viewport at D5/Lumion frame rates.
+- **Corona Interactive Rendering (IR):** useful for progressive look development within Max. It still evaluates Corona's path-traced scene and shares machine resources; render time and convergence depend on scene complexity, available compute, memory, and settings. It is not a guaranteed real-time viewport at D5/Lumion frame rates.
 - **Fast real-time preview:** feasible by translating the scene to a separate real-time renderer. The preview is an approximation, not a second Corona session.
 - **Existing bridges:** D5 Sync and Lumion LiveSync provide vendor-owned 3ds Max synchronization into their respective applications where supported. Unreal's Datasmith exporter and Direct Link are another route to Unreal/Twinmotion. These integrations do not expose a general-purpose public renderer API, and none promises Corona-equivalent output.
 - **Public API boundary:** MAXScript and the 3ds Max SDK can inspect/manipulate scenes, run exporters, and build tools. A focused MAXScript exporter is a practical prototype; robust change notifications, incremental updates, and a dockable UI are better suited to a compiled 3ds Max SDK plugin plus a companion preview application. No public API can make Corona itself render at the speed or with the rendering model of a real-time engine.
