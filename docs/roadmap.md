@@ -18,6 +18,13 @@
 5. **Compatibility and release:** test named Max, Corona, exporter, engine, OS, and GPU combinations; publish a support matrix and measured performance methodology.
 6. **Feature diagnostics:** categorized conversion report with examples and actionable warnings for unsupported Corona features and missing dependencies.
 
+## Compatibility plan
+
+- The current script is intended to be version-agnostic, but is **not verified** against any 3ds Max or Corona release. It requires a working OBJ exporter; the Corona version is not directly used by this OBJ-only prototype.
+- Before calling a combination supported, test the sample-scene export and browser refresh on that exact 3ds Max build, OS, and OBJ exporter. Record whether simple materials export and note limitations.
+- For a future Corona-aware adapter, test each supported Corona release only with the 3ds Max versions that Chaos lists as compatible. Track Max build, Corona build, export format/plugin version, OS, and preview-engine version as separate matrix fields.
+- Initially support only combinations with repeatable smoke-test results. Add new annual Max/Corona releases after testing rather than assuming old scripts or material mappings remain compatible.
+
 ## Out of scope for the prototype
 
 - Matching Corona final pixels or exposing Corona internals.
